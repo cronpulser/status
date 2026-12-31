@@ -1,7 +1,7 @@
 # Upptime configuration for the public status page (repo cronpulser/status).
 # Copy this file's content into .upptimerc.yml in that repo, replacing the
-# template's file. Checks run every 5 minutes on GitHub Actions; a site is
-# "down" when it does not answer 200. The API check uses /health, which
+# template's file. Checks are scheduled every 5 minutes on GitHub
+# Actions, but GitHub starts them only every few hours; a site is "down" when it does not answer 200. The API check uses /health, which
 # returns 503 when the scheduler, queue, workers or database are unhealthy.
 owner: cronpulser
 repo: status
@@ -24,7 +24,7 @@ status-website:
   introTitle: "CronPulser service status"
   introMessage: >-
     Live status and uptime history of the CronPulser scheduler, app and
-    website. Checked every 5 minutes from GitHub, outside our own servers.
+    website. Checked regularly from GitHub, outside our own servers.
   navbar:
     - title: Status
       href: /
